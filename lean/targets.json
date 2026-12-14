@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7a8ea4f9a743d6fdf35e516d2c0c4160d2962f48405d8e40f29cca058b0e1752",
-      "source": {
-        "revision": "94e4f549a58d48719b74ed0ee4c7a9865f044a84",
-        "path": "README.md",
-        "sha256": "6881ee6abf0d2f04c03d817b01e6f0715b65c57cebefc10bfe336e92f757f250",
-        "authors": [
-          "John M. Campbell"
-        ],
-        "locator": "Prime example, line 17",
-        "prior_credit": "John M. Campbell contributed this example to the sequence introduced by John M. Campbell."
-      },
       "reading": {
         "en": {
           "statement": "The term at index sixteen equals 1062053250251407755176413469419400772901 and is prime.",
@@ -35,7 +23,43 @@
           "title": "第十六个素数连乘积的平方加一的素性",
           "value": "核对数表只能确定数值，还需独立证明这一项为素数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The last prime in the product is fifty three, since the indexing of primes starts at zero in Lean.",
+        "correspondence": {
+          "conclusion": "The term at index sixteen equals 1062053250251407755176413469419400772901 and is prime.",
+          "correspondence": "The term is computed with exactly sixteen primes. The conjunction checks the decimal value and primality of that same natural number.",
+          "definitions": "For each nonnegative integer n, take the product of the first n primes, square it and add one. The empty product is one.",
+          "hypotheses": "For each nonnegative integer n, take the product of the first n primes, square it and add one. The empty product is one.",
+          "reviewer": "site-review-szdRL0ZPXI4GbzD4egR5tT8dF0ote0xZUJUhvKz2pUw",
+          "scope": "Prime example, line 17",
+          "source_statement": "(p_16#)^2+1 = 1062053250251407755176413469419400772901 is prime."
+        },
+        "dependencies": "Mathlib natural prime enumeration and finite products.",
+        "domains": "Natural number indices with zero designating the empty product. Prime enumeration starts with two.",
+        "evidence": {
+          "audit_sha256": "2ea107a9057898bfd40c0cd855f66022c447a8a9a940bc23ff30036e7a368c97",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4a9dd20fc27865d9fb8c19bad1dd370145d4ab4b255e61d973a69eefe5deb93c"
+        },
+        "nonvacuity": "The products exist at all natural indices. The first four values are two, five, thirty seven and nine hundred and one.",
+        "preparer": "site-publication-94e4f549a58d48719b74ed0ee4c7a9865f044a84",
+        "reviewer": "site-review-szdRL0ZPXI4GbzD4egR5tT8dF0ote0xZUJUhvKz2pUw",
+        "source_sha256": "6881ee6abf0d2f04c03d817b01e6f0715b65c57cebefc10bfe336e92f757f250",
+        "target_digest": "7a8ea4f9a743d6fdf35e516d2c0c4160d2962f48405d8e40f29cca058b0e1752"
+      },
+      "source": {
+        "authors": [
+          "John M. Campbell"
+        ],
+        "locator": "Prime example, line 17",
+        "path": "README.md",
+        "prior_credit": "John M. Campbell contributed this example to the sequence introduced by John M. Campbell.",
+        "revision": "94e4f549a58d48719b74ed0ee4c7a9865f044a84",
+        "sha256": "6881ee6abf0d2f04c03d817b01e6f0715b65c57cebefc10bfe336e92f757f250"
+      },
+      "state": "ready",
+      "target_digest": "7a8ea4f9a743d6fdf35e516d2c0c4160d2962f48405d8e40f29cca058b0e1752"
     }
   }
 }

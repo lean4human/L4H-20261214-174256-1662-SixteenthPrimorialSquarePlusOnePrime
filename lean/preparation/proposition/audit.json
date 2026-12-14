@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Counting from the prime two as index zero, the last prime included is fifty three. The following prime fifty nine does not enter.",
+      "clause": "source-claim",
+      "conclusion": "Reproducing the decimal numeral proves the first conjunct. The second conjunct asks whether the resulting natural number itself is prime.",
+      "definitions": "The expression uses the square of the product of the first sixteen primes plus one. The equality and the primality test apply to the same term.",
+      "dependencies": "The equality uses finite products and natural exponentiation. Primality is the usual predicate on natural numbers and is independent of the table lookup.",
+      "hypotheses": "No premise of primality is assumed. Natural arithmetic and the fixed prime enumeration determine the claimed number.",
+      "nonvacuity": "The predecessor factors completely as the square of the product through fifty three. Base two has full order by modular powering and the greatest common divisor tests for those sixteen prime divisors.",
+      "quantifiers": "The index is fixed at sixteen. The proposition makes no assertion about the next or any other term.",
+      "scope_and_credit": "This single example is attributed to the sequence entry on line seventeen. Its primality makes it distinct from simply checking the table row.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4a9dd20fc27865d9fb8c19bad1dd370145d4ab4b255e61d973a69eefe5deb93c",
+  "repository": "lean4human/L4H-20261214-174256-1662-SixteenthPrimorialSquarePlusOnePrime",
+  "reviewer_operation": "site-review-szdRL0ZPXI4GbzD4egR5tT8dF0ote0xZUJUhvKz2pUw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The example at line seventeen displays a single integer and separately asserts it is prime. I matched its digits with the Lean literal, the original line and both public statements. I recomputed the product ending at fifty three. A Lucas order certificate using base two independently verifies primality with all factors of the predecessor known.",
+  "source_digest": "6881ee6abf0d2f04c03d817b01e6f0715b65c57cebefc10bfe336e92f757f250",
+  "target_id": "proposition"
+}
