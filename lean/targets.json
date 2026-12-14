@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-174256-1662-SixteenthPrimorialSquarePlusOnePrime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7a8ea4f9a743d6fdf35e516d2c0c4160d2962f48405d8e40f29cca058b0e1752",
+      "source": {
+        "revision": "94e4f549a58d48719b74ed0ee4c7a9865f044a84",
+        "path": "README.md",
+        "sha256": "6881ee6abf0d2f04c03d817b01e6f0715b65c57cebefc10bfe336e92f757f250",
+        "authors": [
+          "John M. Campbell"
+        ],
+        "locator": "Prime example, line 17",
+        "prior_credit": "John M. Campbell contributed this example to the sequence introduced by John M. Campbell."
+      },
+      "reading": {
+        "en": {
+          "statement": "The term at index sixteen equals 1062053250251407755176413469419400772901 and is prime.",
+          "title": "Primality of one plus the square of the sixteenth primorial",
+          "value": "Checking the exact value does not certify primality. This example requires both."
+        },
+        "zh": {
+          "statement": "下标为十六的项等于 1062053250251407755176413469419400772901 且为素数。",
+          "title": "第十六个素数连乘积的平方加一的素性",
+          "value": "核对数表只能确定数值，还需独立证明这一项为素数。"
+        }
+      }
+    }
+  }
 }
